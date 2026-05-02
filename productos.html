@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="logo">
+      <img src="img/littlelogo.png" alt="Liitle Shop">
+  </div>
+
+  <nav id="menu">
+    <a href="index.html">Inicio</a>
+    <a href="informacion.html">Información</a>
+    <a href="productos.html">Productos</a>
+    <a href="carrito.html">Carrito</a>
+    <a href="perfil.html">Perfil</a>
+  </nav>
+
+  <div class="header-right">
+    <input type="text" id="buscador" placeholder="Buscar...">
+    <button onclick="buscar()">🔍</button>
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+
+<!--TITULO-->
+<main>
+<h1 class="titulo">Nuestros Productos</h1>
+
+
+
+
+<!--PRODUCTOS-->
+<div class="grid">
+
+  <div class="card producto">
+    <img src="img/rubor1.png">
+    <h3>Rubor Rosé</h3>
+    <p>Acabado natural y suave</p>
+    <span>$120</span>
+    <button onclick="agregarCarrito('Rubor Rosé',120, 'img/rubor1.png','Acabado natural')">Agregar</button>
+  </div>
+
+  <div class="card producto">
+    <img src="img/rubor2.png">
+    <h3>Rubor Soft</h3>
+    <p>Define tu rostro</p>
+    <span>$150</span>
+    <button onclick="agregarCarrito('Rubor Soft',150, 'img/rubor2.png', 'Define tu rostro')">Agregar</button>
+  </div>
+
+  <div class="card producto">
+    <img src="img/rubor3.png">
+    <h3>Rubor Peach</h3>
+    <p></p>
+    <span>$130</span>
+    <button onclick="agregarCarrito('Rubor Peach',130, 'img/rubor3.png','')">Agregar</button>
+  </div>
+
+  <div class="card producto">
+    <img src="img/rubor4.png">
+    <h3>Rubor Lila Espacial</h3>
+    <p></p>
+    <span>$145</span>
+    <button onclick="agregarCarrito('Rubor Lila Espacial',145,'img/rubor4.png','')">Agregar</button>
+  </div>
+    
+</div>
+
+<!--PRODUCTOS SEGUNDA SECCION-->
+<div class="grid">
+
+  <div class="card producto">
+    <img src="img/contorno1.png">
+    <h3>Contorno High</h3>
+    <p></p>
+    <span>$120</span>
+    <button onclick="agregarCarrito('Contorno High',120, 'img/contorno1.png','')">Agregar</button>
+  </div>
+
+  <div class="card producto">
+    <img src="img/contorno3.png">
+    <h3>Contorno Two Tones</h3>
+    <p></p>
+    <span>$150</span>
+    <button onclick="agregarCarrito('Contorno Two Tones',150,'img/contorno3.png','')">Agregar</button>
+  </div>
+    
+</div>
+</main>
+
+
+
+
+    
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h4>Little Star ✨</h4>
+      <p>Maquillaje en tonos pastel que resalta tu belleza natural.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Redes sociales</h4>
+      <a href="https://www.instagram.com/littlestar00392?igsh=MjZkMzhodzhxejF5"target="_blank">Instagram</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contacto</h4>
+        <a href="mailto:littlestar@gmail.com"target="_blank">Enviar correo</a>
+      <p>Tel: 55 5555 5555</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Little Star - Todos los derechos reservados
+  </div>
+</footer>
+
+
+
+
+    
+<script src="js/script.js"></script>
+</body>
+</html>
